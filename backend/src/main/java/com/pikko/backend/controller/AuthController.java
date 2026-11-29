@@ -6,6 +6,9 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.pikko.backend.dto.AuthResponse;
+import com.pikko.backend.dto.LoginRequest;
 import com.pikko.backend.dto.RegistroRequest;
 import com.pikko.backend.dto.UsuarioDTO;
 import com.pikko.backend.service.AuthService;
@@ -24,5 +27,10 @@ public class AuthController {
     @ResponseStatus(HttpStatus.CREATED)
     public UsuarioDTO registrar(@Valid @RequestBody RegistroRequest request) {
         return authService.registrar(request);
+    }
+
+    @PostMapping("/login")
+    public AuthResponse login(@Valid @RequestBody LoginRequest request){
+        return authService.login(request);
     }
 }
