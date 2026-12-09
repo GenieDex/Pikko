@@ -19,11 +19,4 @@ frontend/dist/
 credenciales*.json
 google-credentials*.json
 
-# Material de estudio: vídeos renderizados
-aprender/videos/media/
-aprender/videos/*.mp4
-aprender/videos/voz/
-aprender/videos/muestras/
-aprender/
-
 docs/
